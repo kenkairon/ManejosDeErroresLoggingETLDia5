@@ -1,0 +1,58 @@
+2026-01-13 19:06:36,347 - INFO - 🎯 Iniciando pipeline ETL completo
+2026-01-13 19:06:36,348 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,348 - ERROR - 💥 extracción de datos falló en 0.00s: Error de conexión a fuente de datos
+2026-01-13 19:06:36,348 - ERROR - 🚨 Pipeline ETL falló: Error de conexión a fuente de datos
+2026-01-13 19:06:36,348 - INFO - 🎯 Iniciando pipeline ETL completo
+2026-01-13 19:06:36,348 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,350 - INFO - Extraídos 100 registros
+2026-01-13 19:06:36,350 - INFO - ✅ extracción de datos completada en 0.00s
+2026-01-13 19:06:36,366 - INFO - 🚀 Iniciando transformación de datos
+2026-01-13 19:06:36,372 - INFO - Transformados 100 registros
+2026-01-13 19:06:36,372 - INFO - ✅ transformación de datos completada en 0.01s
+2026-01-13 19:06:36,372 - INFO - 🚀 Iniciando carga de datos
+2026-01-13 19:06:36,372 - INFO - Cargados 100 registros exitosamente
+2026-01-13 19:06:36,372 - INFO - ✅ carga de datos completada en 0.00s
+2026-01-13 19:06:36,373 - INFO - 🎉 Pipeline ETL completado exitosamente
+2026-01-13 19:06:36,373 - INFO - 🎯 Iniciando pipeline ETL completo
+2026-01-13 19:06:36,373 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,374 - INFO - Extraídos 100 registros
+2026-01-13 19:06:36,375 - INFO - ✅ extracción de datos completada en 0.00s
+2026-01-13 19:06:36,375 - INFO - 🚀 Iniciando transformación de datos
+2026-01-13 19:06:36,376 - INFO - Transformados 100 registros
+2026-01-13 19:06:36,377 - INFO - ✅ transformación de datos completada en 0.00s
+2026-01-13 19:06:36,377 - INFO - 🚀 Iniciando carga de datos
+2026-01-13 19:06:36,377 - INFO - Cargados 100 registros exitosamente
+2026-01-13 19:06:36,377 - INFO - ✅ carga de datos completada en 0.00s
+2026-01-13 19:06:36,377 - INFO - 🎉 Pipeline ETL completado exitosamente
+2026-01-13 19:06:36,378 - INFO - 🎯 Iniciando pipeline ETL completo
+2026-01-13 19:06:36,378 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,378 - ERROR - 💥 extracción de datos falló en 0.00s: Error de conexión a fuente de datos
+2026-01-13 19:06:36,379 - ERROR - 🚨 Pipeline ETL falló: Error de conexión a fuente de datos
+2026-01-13 19:06:36,379 - INFO - 🎯 Iniciando pipeline ETL completo
+2026-01-13 19:06:36,379 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,380 - INFO - Extraídos 100 registros
+2026-01-13 19:06:36,380 - INFO - ✅ extracción de datos completada en 0.00s
+2026-01-13 19:06:36,380 - INFO - 🚀 Iniciando transformación de datos
+2026-01-13 19:06:36,381 - INFO - Transformados 100 registros
+2026-01-13 19:06:36,381 - INFO - ✅ transformación de datos completada en 0.00s
+2026-01-13 19:06:36,382 - INFO - 🚀 Iniciando carga de datos
+2026-01-13 19:06:36,382 - INFO - Cargados 100 registros exitosamente
+2026-01-13 19:06:36,382 - INFO - ✅ carga de datos completada en 0.00s
+2026-01-13 19:06:36,382 - INFO - 🎉 Pipeline ETL completado exitosamente
+2026-01-13 19:06:36,383 - INFO - 🎯 Iniciando pipeline ETL completo
+2026-01-13 19:06:36,384 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,384 - INFO - Extraídos 100 registros
+2026-01-13 19:06:36,385 - INFO - ✅ extracción de datos completada en 0.00s
+2026-01-13 19:06:36,385 - INFO - 🚀 Iniciando transformación de datos
+2026-01-13 19:06:36,386 - INFO - Transformados 100 registros
+2026-01-13 19:06:36,387 - INFO - ✅ transformación de datos completada en 0.00s
+2026-01-13 19:06:36,387 - INFO - 🚀 Iniciando carga de datos
+2026-01-13 19:06:36,388 - INFO - Cargados 100 registros exitosamente
+2026-01-13 19:06:36,388 - INFO - ✅ carga de datos completada en 0.00s
+2026-01-13 19:06:36,389 - INFO - 🎉 Pipeline ETL completado exitosamente
+2026-01-13 19:06:36,394 - INFO - 🚀 Iniciando extracción de datos
+2026-01-13 19:06:36,395 - INFO - Extraídos 100 registros
+2026-01-13 19:06:36,395 - INFO - ✅ extracción de datos completada en 0.00s
+2026-01-13 19:06:36,396 - INFO - 🚀 Iniciando transformación de datos
+2026-01-13 19:06:36,397 - INFO - Transformados 100 registros
+2026-01-13 19:06:36,397 - INFO - ✅ transformación de datos completada en 0.00s
